@@ -1,17 +1,15 @@
 Welcome to Vector Gem!
 
-Download the Vector Gem app in the AppStore. 
-https://apps.apple.com/us/app/cashing-up/id6447270812
+Download the App in the AppStore. 
 
-Data privacy regulations: https://github.com/astroPythoner/CashingUp/wiki/Privacy-Policy
+Data privacy regulations: https://github.com/CashingUp/CashingUp/wiki/Privacy-Policy
 
 Support: https://github.com/astroPythoner/CashingUp/wiki/Support-and-Handbook
 
 Deutsch (German):
 
-Lade dir die Vector Gem App im AppStore herunter. 
-https://apps.apple.com/us/app/cashing-up/id6447270812
+Lade dir die App im AppStore herunter. 
 
 Datenschutzerklärung: https://github.com/astroPythoner/CashingUp/wiki/Datenschutzerklärung
 
-Support: https://github.com/astroPythoner/Vector-Gem/wiki/Support-und-Benutzerhandbuch
+Support: https://github.com/astroPythoner/CashingUp/wiki/Support-und-Benutzerhandbuch
