@@ -1,6 +1,6 @@
 # Willkommen to CashingUp!
 
-Downloadthe App in the AppStore.
+Download the App in the AppStore.
 
 ## Privacy Policy: 
 https://github.com/astroPythoner/CashingUp/wiki/Privacy-Policy
