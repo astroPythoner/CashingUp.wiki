@@ -2,7 +2,7 @@ Welcome to Cashing Up!
 
 Download the App in the AppStore. 
 
-Data privacy regulations: https://github.com/CashingUp/wiki/Privacy-Policy
+Data privacy regulations: https://github.com/astroPythoner/CashingUp/wiki/Privacy-Policy
 
 Support: https://github.com/astroPythoner/CashingUp/wiki/Support-and-Handbook
 
