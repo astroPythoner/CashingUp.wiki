@@ -1,4 +1,4 @@
-# Willkommen to CashingUp!
+# Welcome to CashingUp!
 
 Download the App in the AppStore.
 
