@@ -1,4 +1,4 @@
-This privacy policy describes the types of information collected by Vector Gem and how this information is used.
+This privacy policy describes the types of information collected by CashingUp and how this information is used.
 
 # Personal information
 
@@ -6,7 +6,7 @@ The app does not collect any personal information about you.
 
 # Support
 
-Users can send an email if they need support or help with Vector Gem. If you submit a support request, I will receive your email address and possibly other personal and non-personal information that you provide related yourself to your support request (“Support Information”).
+Users can send an email if they need support or help with CashingUp. If you submit a support request, I will receive your email address and possibly other personal and non-personal information that you provide related yourself to your support request (“Support Information”).
 The emails are deleted after the request has been answered and no data is stored.
 
 In the event that a user identifies himself/herself as a child through a support request or feedback, I will not collect, store or use and will delete in a secure manner any personal information of such a user.
