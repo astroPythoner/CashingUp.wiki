@@ -1,4 +1,4 @@
-Welcome to Vector Gem!
+Welcome to Cashing Up!
 
 Download the App in the AppStore. 
 
