@@ -1,4 +1,4 @@
-Diese Datenschutzerklärung beschreibt die Informationen, die durch Vector Gem gesammelt werden, sowie die Nutzung dieser Informationen.
+Diese Datenschutzerklärung beschreibt die Informationen, die durch CashingUp gesammelt werden, sowie die Nutzung dieser Informationen.
 
 # Personenbezogene Daten
 
